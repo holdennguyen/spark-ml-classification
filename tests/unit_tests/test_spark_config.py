@@ -14,14 +14,14 @@ class TestSparkConfig:
         """Test creating a Spark session"""
         spark = get_spark_session("TestApp")
         assert spark is not None
-        assert spark.appName == "TestApp"
+        assert spark.conf.get("spark.app.name") == "TestApp"
         stop_spark_session(spark)
     
     def test_get_spark_session_default(self):
         """Test creating a Spark session with default parameters"""
         spark = get_spark_session()
         assert spark is not None
-        assert spark.appName == "SparkMLClassification"
+        assert spark.conf.get("spark.app.name") == "SparkMLClassification"
         stop_spark_session(spark)
     
     def test_stop_spark_session(self):
