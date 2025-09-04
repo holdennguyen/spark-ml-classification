@@ -1,39 +1,4 @@
-# Core Spark dependencies
-pyspark==3.5.0
-delta-spark==3.0.0
-
-# Data processing and analysis
-pandas==2.1.4
-numpy==1.24.3
-scikit-learn==1.3.2
-
-# Machine learning
-tensorflow==2.15.0
-keras==2.15.0
-
-# Visualization
-matplotlib==3.8.2
-seaborn==0.13.0
-plotly==5.17.0
-
-# Jupyter notebooks
-jupyter==1.0.0
-ipykernel==6.27.1
-
-# Testing
-pytest==7.4.3
-pytest-cov==4.1.0
-
-# Utilities
-pyyaml==6.0.1
-python-dotenv==1.0.0
-click==8.1.7
-
-# Development tools
-black==23.11.0
-flake8==6.1.0
-isort==5.12.0
-
-# Documentation
-sphinx==7.2.6
-sphinx-rtd-theme==1.3.0
+# Essential packages for Spark ML Demo
+pyspark>=3.4.0
+pandas>=1.5.0
+numpy>=1.21.0
